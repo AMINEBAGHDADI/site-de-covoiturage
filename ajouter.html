@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="MesStyles.css">
+    <title>Document</title>
+</head>
+<body>
+    <form action="ajout.php" method="post" onsubmit="verif_1()">
+        <fieldset>
+            <legend>information sur le trajet</legend>
+            <label for="">Départ:</label>
+            <br>
+            <input type="text" name="dep" id="dep">
+            <br><br>
+            <label for="">destination:</label>
+            <br>
+            <input type="text" name="des" id="des">
+            <br><br>
+            <label for="">Date:</label>
+            <br>
+            <input type="date" name="date" id="date">
+            <br><br>
+            <label for="">Heure de Départ:</label>
+            <br>
+            <input type="time" name="time" id="time">
+
+            
+        </fieldset>
+        <fieldset>
+            <legend>Information Generales</legend>
+            <label for="">Id conducteur:</label>
+            <br>
+            <input onblur="active()" type="text" name="idcon" id="idcon">
+            <br><br>
+            <label for="">Nombre de places disponible:</label>
+            <br>
+            <input type="number" name="nbp" id="nbp" min="2" max="5" disabled>
+            <br><br>
+            <input onchange="valeur()" type="range" name="prix" id="range" min="10" max="50">
+            <output name="prix" id="out"></output>
+
+
+        </fieldset>
+        <input class="but" type="submit" value="Ajouter">
+        <input class="but" type="reset" value="Annuler">
+    </form>
+    <script src="controle.js"></script>
+    
+</body>
+</html>
